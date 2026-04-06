@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "crates/phubcli",
+    "crates/phub-cli",
+]
+resolver = "2"

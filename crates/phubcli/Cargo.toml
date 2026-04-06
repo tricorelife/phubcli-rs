@@ -1,0 +1,17 @@
+[package]
+name = "phubcli"
+version = "0.4.0"
+edition = "2021"
+description = "Core library for phub-cli – browse, search, play and download videos from the terminal"
+license = "GPL-3.0"
+repository = "https://github.com/curtosis-org/phub-cli"
+keywords = ["cli", "video", "terminal", "mpv", "yt-dlp"]
+categories = ["command-line-utilities", "multimedia"]
+
+[dependencies]
+reqwest = { version = "0.12", features = ["json"] }
+scraper = "0.20"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+thiserror = "1"
